@@ -116,7 +116,7 @@ const t = {
     finalTitle: 'Selling to the Gulf, or want to start?',
     finalSub: "Send us one photo of a product — we'll come back with a real landed price in 48 hours. Free, no commitment.",
     finalCta1: 'Chat on WhatsApp',
-    email: 'Robin@papaclaw.cn',
+    email: 'info@papaclaw.cn',
     location: 'Guangzhou, China · Dubai, UAE',
     copyright: 'China sourcing, built for the Gulf.',
     photoPlaceholders: ['Founder photo (Dubai years)', 'Team photo (Guangzhou office)', 'Warehouse / inspection photos'],
@@ -194,7 +194,7 @@ const t = {
     finalTitle: 'تبيع في الخليج، أو تبي تبدأ؟',
     finalSub: 'أرسل لنا صورة منتج واحد — ونرجع لك بسعر شامل حقيقي خلال ٤٨ ساعة. مجاناً وبلا التزام.',
     finalCta1: 'تواصل عبر واتساب',
-    email: 'Robin@papaclaw.cn',
+    email: 'info@papaclaw.cn',
     location: 'قوانغتشو، الصين · دبي، الإمارات',
     copyright: 'الاستيراد من الصين — مُصمَّم خصيصاً للخليج.',
     photoPlaceholders: ['صورة المؤسس (سنوات دبي)', 'صورة الفريق (مكتب قوانغتشو)', 'صور المستودع والفحص'],
@@ -1259,14 +1259,14 @@ export default function App() {
                 {
                   en: '10. Fraud Warning — Protect Yourself',
                   ar: '١٠. تحذير من الاحتيال — احمِ نفسك',
-                  bodyEn: 'We communicate and invoice only through this website, the email Robin@papaclaw.cn, and WhatsApp +971 58 514 6139. We will never ask you to pay into a personal bank account. If you receive an invoice or payment request claiming to be from us through any other channel, contact us on the number above before paying.',
-                  bodyAr: 'نتواصل ونفوتر فقط عبر هذا الموقع، والبريد Robin@papaclaw.cn، وواتساب +971 58 514 6139. لن نطلب منك أبداً الدفع إلى حساب بنكي شخصي. إذا استلمت فاتورة أو طلب دفع يدّعي أنه منا عبر أي قناة أخرى، تواصل معنا على الرقم أعلاه قبل الدفع.',
+                  bodyEn: 'We communicate and invoice only through this website, the email info@papaclaw.cn, and WhatsApp +971 58 514 6139. We will never ask you to pay into a personal bank account. If you receive an invoice or payment request claiming to be from us through any other channel, contact us on the number above before paying.',
+                  bodyAr: 'نتواصل ونفوتر فقط عبر هذا الموقع، والبريد info@papaclaw.cn، وواتساب +971 58 514 6139. لن نطلب منك أبداً الدفع إلى حساب بنكي شخصي. إذا استلمت فاتورة أو طلب دفع يدّعي أنه منا عبر أي قناة أخرى، تواصل معنا على الرقم أعلاه قبل الدفع.',
                 },
                 {
                   en: '11. Changes & Contact',
                   ar: '١١. التعديلات والتواصل',
-                  bodyEn: 'We may update these terms from time to time; the version published on this page applies to new orders from its date of publication. For any questions about these terms, contact Robin@papaclaw.cn.',
-                  bodyAr: 'قد نحدّث هذه الشروط من وقت لآخر؛ وتسري النسخة المنشورة في هذه الصفحة على الطلبات الجديدة من تاريخ نشرها. لأي استفسار حول هذه الشروط، راسلنا على Robin@papaclaw.cn.',
+                  bodyEn: 'We may update these terms from time to time; the version published on this page applies to new orders from its date of publication. For any questions about these terms, contact info@papaclaw.cn.',
+                  bodyAr: 'قد نحدّث هذه الشروط من وقت لآخر؛ وتسري النسخة المنشورة في هذه الصفحة على الطلبات الجديدة من تاريخ نشرها. لأي استفسار حول هذه الشروط، راسلنا على info@papaclaw.cn.',
                 },
               ].map((s) => (
                 <div key={s.en}>
@@ -1375,7 +1375,7 @@ export default function App() {
                   </a>
                 </li>
                 <li>
-                  <a href="mailto:Robin@papaclaw.cn" className="hover:text-white">Robin@papaclaw.cn</a>
+                  <a href="mailto:info@papaclaw.cn" className="hover:text-white">info@papaclaw.cn</a>
                 </li>
                 <li className="flex items-center gap-2">
                   <MapPin className="h-4 w-4" /> {c.location}
